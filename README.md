@@ -74,19 +74,22 @@ These images are generated from the included synthetic dataset using the analysi
 
 ### 1. Dataset overview
 
-![Summary report](docs/screenshots/summary.png)
+<img width="1192" height="376" alt="summary (1)" src="https://github.com/user-attachments/assets/82778f87-33dd-49a0-8852-f42d9861203e" />
 
 The overview shows the dataset dimensions, missing cells and completeness.
 
 ### 2. Numerical distribution
+<img width="1350" height="600" alt="distribution (1)" src="https://github.com/user-attachments/assets/965339fe-fdc9-47e0-aa06-bee9d35266b3" />
 
-![Distribution report](docs/screenshots/distribution.png)
+
 
 A histogram reveals the spread and concentration of sales values. The dashboard also provides box plots.
 
 ### 3. Data quality
 
-![Quality report](docs/screenshots/quality.png)
+<img width="1350" height="600" alt="quality" src="https://github.com/user-attachments/assets/a1aea8d6-f167-45d7-8f74-2e526fffdbd9" />
+
+
 
 Missing-value counts help identify columns requiring cleaning before modeling.
 
